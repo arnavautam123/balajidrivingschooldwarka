@@ -1,0 +1,402 @@
+[15/01/26, 11:37:54 PM] Arnav: ‎Read more
+[15/01/26, 11:46:04 PM] Sudhanshu: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Driving School – Dwarka | Learn to Drive Safely</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- General Styles --- */
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #007bff;
+            --dark-black: #1a1a1a;
+            --soft-white: #f8f9fa;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--dark-black);
+            background-color: var(--soft-white);
+        }
+
+        a {
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        ul { list-style: none; }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.3);
+        }
+
+        .btn:hover {
+            background: var(--dark-black);
+            transform: translateY(-3px);
+        }
+
+        /* --- Navigation --- */
+        nav {
+            background: var(--white);
+            height: 80px;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: var(--primary-blue);
+        }
+
+        .nav-links {
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: var(--dark-black);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJMtpte4DMj6kdQ2ThbUZ-WS_PeBWU0ftdUw&s');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 80px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        /* --- About Section --- */
+        .about {
+            padding: 100px 0;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJMtpte4DMj6kdQ2ThbUZ-WS_PeBWU0ftdUw&s');
+            background-attachment: fixed;
+            background-size: cover;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-blue);
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: #444;
+        }
+
+        /* --- Courses Section --- */
+        .courses {
+            padding: 100px 0;
+            background: var(--soft-white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .course-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .course-info {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .course-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--primary-blue);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 15px 0;
+            color: var(--dark-black);
+        }
+
+        .duration {
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* --- Rating Section --- */
+        .rating {
+            padding: 80px 0;
+            background: linear-gradient(rgba(0, 86, 179, 0.85), rgba(0, 86, 179, 0.85)), 
+                        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJMtpte4DMj6kdQ2ThbUZ-WS_PeBWU0ftdUw&s');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .stars {
+            color: #ffcc00;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .rating h2 { font-size: 3rem; margin-bottom: 10px; }
+        .rating p { font-size: 1.2rem; opacity: 0.9; }
+
+        /* --- Contact Section --- */
+        .contact {
+            padding: 100px 0;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://media.zigcdn.com/media/content/2023/Sep/650adca9aec07.jpg?tr=w-420');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        .phone-number {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 20px 0;
+            color: var(--white);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--dark-black);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for demo, can add hamburger later */
+            .hero-content h1 { font-size: 2.2rem; }
+            .hero-content p { font-size: 1.1rem; }
+            .phone-number { font-size: 1.8rem; }
+        }
+
+        /* Animation */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo"><i class="fas fa-steering-wheel"></i> BALAJI DRIVING SCHOOL</a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content fade-in">
+            <h1>BALAJI DRIVING SCHOOL – DWARKA</h1>
+            <p>Learn Safe. Drive Confident.</p>
+            <a href="tel:+919999196765" class="btn">Enroll Now</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Balaji Driving School in Dwarka provides professional driving lessons with experienced instructors. We focus on safety, confidence, and real road confidence. Our mission is to transform nervous beginners into skilled, responsible drivers.</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Our Driving Courses</h2>
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNponizpx_riVFprV3xarnDGc8pHlH_vfZcQ&s');"></div>
+                    <div class="course-info">
+                        <h3>Santro / WagonR</h3>
+                        <p>Perfect for beginners looking for easy handling.</p>
+                        <div class="price">₹3000</div>
+                        <div class="duration">
+                            <p><strong>Option 1:</strong> 7 Days – 1 Hour/day</p>
+                            <p><strong>Option 2:</strong> 14 Days – 30 Mins/day</p>
+                        </div>
+                        <a href="tel:+919999196765" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://media.zigcdn.com/media/content/2023/Sep/650adca9aec07.jpg?tr=w-420');"></div>
+                    <div class="course-info">
+                        <h3>i20 / Baleno</h3>
+                        <p>Learn to drive in premium hatchback models.</p>
+                        <div class="price">₹3500</div>
+                        <div class="duration">
+                            <p><strong>Option 1:</strong> 7 Days – 1 Hour/day</p>
+                            <p><strong>Option 2:</strong> 14 Days – 30 Mins/day</p>
+                        </div>
+                        <a href="tel:+919999196765" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rating Section -->
+    <section class="rating">
+        <div class="container">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+            <h2>4.6 / 5</h2>
+            <p>Trusted by hundreds of successful learners in Dwarka</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Ready to Start?</h2>
+            <p>Call our expert instructors today and book your first lesson.</p>
+            <a href="tel:+919999196765" class="phone-number"><i class="fas fa-phone-alt"></i> +91 99991 96765</a>
+            <a href="tel:+919999196765" class="btn">Call Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <span class="footer-logo">BALAJI DRIVING SCHOOL</span>
+            <p><i class="fas fa-map-marker-alt"></i> Dwarka, New Delhi</p>
+            <p style="margin-top: 15px; font-size: 0.8rem; opacity: 0.6;">&copy; 2024 Balaji Driving School. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
